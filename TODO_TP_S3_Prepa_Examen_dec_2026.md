@@ -43,27 +43,27 @@
 
 ## 0. Préparation
 
-| ✔    | Tâche                                                                      | Qui        | Statut | Remarque |
-| ---- | -------------------------------------------------------------------------- | ---------- | ------ | -------- |
-| [ x] | Dépôt Git créé et partagé avec l'enseignant                                | Etudiant 1 | fais   |          |
-| [x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Etudiant 1 | fais   |          |
-| [x]  | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Etudiant 1 | fais   |          |
-| [ x] | Connexion à la base configurée et testée                                   | Etudiant 1 | fais   |          |
-| [x ] | Répartition des tâches entre les deux membres du binôme                    | Etudiant 1 | fais   |          |
-| [x ] | Lecture complète du sujet et liste des questions au besoin                 | Etudiant 1 | fais   |          |
+| ✔    | Tâche                                                                      | Qui        | Statut | Remarque                    |
+| ---- | -------------------------------------------------------------------------- | ---------- | ------ | --------------------------- |
+| [ x] | Dépôt Git créé et partagé avec l'enseignant                                | Etudiant 1 | fais   | partager avec l'enseignant? |
+| [x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Etudiant 1 | fais   |                             |
+| [x]  | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Etudiant 1 | fais   |                             |
+| [ x] | Connexion à la base configurée et testée                                   | Etudiant 1 | fais   |                             |
+| [x ] | Répartition des tâches entre les deux membres du binôme                    | Etudiant 1 | fais   |                             |
+| [x ] | Lecture complète du sujet et liste des questions au besoin                 | Etudiant 1 | fais   |                             |
 
 ## 1. Conception de la base de données
 
-| ✔   | Tâche                                                                                              | Qui        | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- |
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Etudiant 2 | À faire |          |
-| [ ] | Modèle conceptuel de données (MCD) dessiné                                                         | Etudiant 2 | À faire |          |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             | Etudiant 2 | À faire |          |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Etudiant 2 | À faire |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Etudiant 2 | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Etudiant 2 | À faire |          |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              | Etudiant 2 | À faire |          |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Etudiant 2 | À faire |          |
+| ✔    | Tâche                                                                                              | Qui        | Statut | Remarque |
+| ---- | -------------------------------------------------------------------------------------------------- | ---------- | ------ | -------- |
+| [ x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Etudiant 2 | fais   |          |
+| [x ] | Modèle conceptuel de données (MCD) dessiné                                                         | Etudiant 2 | fais   |          |
+| [x ] | Modèle logique de données (MLD) rédigé                                                             | Etudiant 2 | fais   |          |
+| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Etudiant 2 | fais   |          |
+| [x ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Etudiant 2 | fais   |          |
+| [x ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Etudiant 2 | fais   |          |
+| [x ] | Table des pannes de moto (date de début, date de fin)                                              | Etudiant 2 | fais   |          |
+| [x ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Etudiant 2 | fais   |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
