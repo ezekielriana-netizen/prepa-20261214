@@ -32,7 +32,7 @@
 | 0. Préparation                         | 6/ 6                                |
 | 1. Conception de la base               | 8/ 8                                |
 | 2. Jeu de données de test              | 6/ 6                                |
-| 3. Saisie des tournées                 | / 5                                 |
+| 3. Saisie des tournées                 | 5/ 5                                |
 | 4. Requêtes : bénéfices et rentabilité | / 6                                 |
 | 5. Pannes et disponibilité             | / 5                                 |
 | 6. Salaire des livreurs                | / 7                                 |
@@ -81,13 +81,13 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 3. Saisie des tournées
 
-| ✔   | Tâche                                                                                               | Qui        | Statut  | Remarque |
-| --- | --------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- |
-| [ ] | Formulaire de saisie : date et heure de début                                                       | Etudiant 2 | À faire |          |
-| [ ] | Formulaire de saisie : date et heure de fin                                                         | Etudiant 2 | À faire |          |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                         | Etudiant 2 | À faire |          |
-| [ ] | Formulaire de saisie : montant du carburant                                                         | Etudiant 2 | À faire |          |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Etudiant 2 | À faire |          |
+| ✔    | Tâche                                                                                               | Qui        | Statut | Remarque |
+| ---- | --------------------------------------------------------------------------------------------------- | ---------- | ------ | -------- |
+| [ x] | Formulaire de saisie : date et heure de début                                                       | Etudiant 2 | fais   |          |
+| [x ] | Formulaire de saisie : date et heure de fin                                                         | Etudiant 2 | fais   |          |
+| [x ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                         | Etudiant 2 | fais   |          |
+| [x ] | Formulaire de saisie : montant du carburant                                                         | Etudiant 2 | fais   |          |
+| [x ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Etudiant 2 | fais   |          |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
