@@ -27,17 +27,17 @@
 
 ## Avancement global
 
-| Partie | Progression (cases cochées / total) |
-|---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| Partie                                 | Progression (cases cochées / total) |
+| -------------------------------------- | ----------------------------------- |
+| 0. Préparation                         | 6/ 6                                |
+| 1. Conception de la base               | 8/ 8                                |
+| 2. Jeu de données de test              | 6/ 6                                |
+| 3. Saisie des tournées                 | / 5                                 |
+| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
+| 5. Pannes et disponibilité             | / 5                                 |
+| 6. Salaire des livreurs                | / 7                                 |
+| 7. Application web (Flight MVC)        | / 7                                 |
+| 8. Finalisation                        | / 5                                 |
 
 ---
 
@@ -69,15 +69,15 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 2. Jeu de données de test
 
-| ✔   | Tâche                                                                         | Qui            | Statut  | Remarque |
-| --- | ----------------------------------------------------------------------------- | -------------- | ------- | -------- |
-| [ ] | Script `insert_data.sql` créé                                                 | Etudiant 1     | À faire |          |
-| [ ] | Au moins 4 motos et 4 livreurs                                                | Etudiant 1<br> | À faire |          |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | Etudiant 1<br> | À faire |          |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | Etudiant 1<br> | À faire |          |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Etudiant 1<br> | À faire |          |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois                             | Etudiant 1     | À faire |          |
-|     |                                                                               |                |         |          |
+| ✔    | Tâche                                                                         | Qui            | Statut | Remarque |
+| ---- | ----------------------------------------------------------------------------- | -------------- | ------ | -------- |
+| [ x] | Script `insert_data.sql` créé                                                 | Etudiant 1     | fais   |          |
+| [x ] | Au moins 4 motos et 4 livreurs                                                | Etudiant 1<br> | fais   |          |
+| [x ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | Etudiant 1<br> | fais   |          |
+| [x ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | Etudiant 1<br> | fais   |          |
+| [x ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Etudiant 1<br> | fais   |          |
+| [x ] | Pannes insérées, dont une qui chevauche deux mois                             | Etudiant 1     | fais   |          |
+|      |                                                                               |                |        |          |
 
 ## 3. Saisie des tournées
 
