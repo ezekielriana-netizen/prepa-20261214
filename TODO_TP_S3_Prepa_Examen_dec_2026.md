@@ -17,7 +17,7 @@
 | --------------------------------- | ------------------------------- |
 | Étudiant 1 : nom, prénom          | ANDRIAMIHARISOA Riana Ezekiel   |
 | Étudiant 1 : numéro étudiant      | ETU004738                       |
-| Étudiant 1 : user Git             |                                 |
+| Étudiant 1 : user Git             | ezekielriana-netizen            |
 | Étudiant 2 : nom, prénom          | RAMILIJAONA Harindranto Koloina |
 | Étudiant 2 : numéro étudiant      | ETU005031                       |
 | Étudiant 2 : user Git             |                                 |
